@@ -1,0 +1,10 @@
+flask
+flask_cors
+numpy<2.0.0
+xgboost
+pandas<2.1.0
+scikit-learn
+gunicorn
+tensorflow==2.15.0
+matplotlib
+gunicorn
