@@ -2,7 +2,7 @@
 
 A machine-learning model that estimates the daily average temperature (T2M) in Egypt from date and weather conditions, served through a Flask REST API in Docker on Hugging Face Spaces.
 
-**Live demo:** [Hugging Face Space](https://huggingface.co/spaces/HagerMaher/Climate_change_AI/Predict) · **API endpoint:** `POST /predict`
+**Live demo:** [Hugging Face Space](https://huggingface.co/spaces/HagerMaher/Climate_change_AI) · **API endpoint:** `POST /predict`
 
 ---
 
